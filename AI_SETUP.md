@@ -12,7 +12,7 @@ Free-tier model access and request limits depend on Google's current availabilit
 ## 2. Deploy the Worker
 1. Open https://dash.cloudflare.com/ and create/sign in to a free account.
 2. Open Workers & Pages, choose Create application, then Create Worker.
-3. Name it `zy kron-ai` without the space (for example, `zy kron-ai` is not required; `zy kron-ai` can be named `zy kron-ai`).
+3. Name it `zy kron-ai` (or any short name you prefer), for example `zy kron-ai`.
 4. Open the Worker editor. Replace the starter code with the contents of this repository's `worker.js`.
 5. Save and deploy. Copy the Worker URL shown by Cloudflare (it ends in `.workers.dev`).
 
